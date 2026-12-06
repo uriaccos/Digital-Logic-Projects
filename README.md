@@ -11,7 +11,7 @@ For example:
   the gcd of 10,5 is 5
   the gcd of 17,13 is 1 (because they are prime numbers)
 
-# GrayCode - 
+# GrayCode
 Gray code is a binary numeral system ordering where any two successive values—and the first and last values in a cyclic sequence—differ by only one bit. 
 
 Synonyms
