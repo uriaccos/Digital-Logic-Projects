@@ -21,5 +21,6 @@ Synonyms
 • Cyclic code or cyclic permutation code  
   
 # Synchronous circuit LCM
+(unfinished project)
 Using Flip flops and Registers to implement the LCM computation logic, instead of the for loop from 1 to 16.  
 The circuit computes the LCM of two non-negative integers.  
